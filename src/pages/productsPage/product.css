@@ -1,0 +1,210 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.size6 {
+    width: 30px;
+    height: 30px;
+}
+
+.box1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.b {
+    display: flex;
+    gap: 20px;
+}
+
+.home {
+    font-weight: 600;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.home a {
+    color: black;
+    text-decoration: none;
+}
+
+.products {
+    font-weight: 600;
+    font-size: 20px;
+    color: gray;
+    cursor: pointer;
+}
+
+.about {
+    font-weight: 600;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.about a {
+    color: black;
+    text-decoration: none;
+}
+
+.icon {
+    font-family: cursive;
+    font-size: 40px;
+}
+
+.image {
+    width: 610px;
+    height: 430px;
+}
+
+.info {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.pName {
+    color: #222222D6;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.pFound {
+    color: #23527580;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: cursive;
+    margin-bottom: 30px;
+}
+
+.pPrice {
+    color: #235275;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.pAbout {
+    width: 540px;
+    color: #235275;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+
+.btnAdd {
+    background-color: #BA5D2C;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 4px;
+}
+
+.imagesC {
+    width: 128px;
+    height: 90px;
+}
+
+.cartModal {
+    margin-left: 74%;
+    width: 300px;
+    height: 100vh;
+    border: none;
+    border: 1px solid gray;
+}
+
+.closeModal {
+    border: none;
+    background-color: inherit;
+    font-size: 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.cartName {
+    font-size: 32px;
+    text-align: center;
+    font-family: cursive;
+    margin-bottom: 30px;
+}
+
+.cardDiv {
+    display: flex;
+    gap: 20px;
+}
+
+.prodName {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.cardPrice {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.count {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.plus, .minus {
+    color: #BA5D2C;
+    border: 2px solid #BA5D2C;
+    width: 21px;
+    height: 21px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.num {
+    font-weight: 700;
+}
+
+.total {
+    font-size: 24px;
+    font-family: cursive;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 200px;
+    margin-bottom: 20px;
+}
+
+.tPrice {
+    font-weight: 700;
+}
+
+.chek {
+    color: white;
+    font-weight: 700;
+    border: none;
+    background-color: #BA5D2C;
+    padding: 14px 20px; 
+    width: 290px;
+    cursor: pointer;
+}
+
+.del {
+    display: flex;
+    gap: 10px;
+}
+
+.btnDelete {
+    border: none;
+    background-color: inherit;
+    cursor: pointer;
+}
